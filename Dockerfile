@@ -1,6 +1,6 @@
 # Build the static agent binary, cross-compiling to the target platform so a
 # multi-arch build under buildx runs the Go toolchain natively.
-FROM --platform=${BUILDPLATFORM} golang:1.27.1@sha256:f44f6e88636cfb311f9ebace870ded69d943f227bb3cb27d32ffd84ea18c43ea AS build
+FROM --platform=${BUILDPLATFORM} golang:1.27.5@sha256:3e9fdd830830e9c6005d172aefd8a14aa1fd193c9975c6cb244b7810173f6d1a AS build
 
 WORKDIR /src
 
