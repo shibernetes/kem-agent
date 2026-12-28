@@ -114,7 +114,7 @@ jobs:
       # same checks that run on a local commit. A hook that modifies a file
       # fails the job, which is how the CI catches a stale config schema.
       - name: Run hooks
-        uses: j178/prek-action@4e14d07f9231acabce116ccfca13b13dd9755ece # v3.0.0
+        uses: j178/prek-action@a823005f58e444f53aa44082571ac2cc45c38a87 # v3.1.3
         with:
           prek-version: ${{ env.PREK_CLI_VERSION }}
 
